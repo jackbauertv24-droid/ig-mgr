@@ -1,0 +1,25 @@
+{
+  "name": "ig-mgr",
+  "version": "0.1.0",
+  "description": "LLM-friendly Instagram CLI for reading posts, creating posts, and interacting",
+  "main": "dist/index.js",
+  "bin": {
+    "ig-mgr": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": ["instagram", "cli", "llm", "automation"],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0",
+    "playwright": "^1.42.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  }
+}
